@@ -123,7 +123,7 @@ if exist "%TOMCAT_PATH%\Test" (
 if exist "%TOMCAT_PATH%\Test.war" (
     del /q "%TOMCAT_PATH%\Test.war" 2>nul
 )
-
+6
 :: ---------------------------
 :: 10. Copier le WAR dans Tomcat/webapps
 :: ---------------------------
